@@ -1,0 +1,99 @@
+/* === Base Styles === */
+* {
+  box-sizing: border-box;
+  transition: all 0.3s ease-in-out;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  animation: fadeIn 1s ease-in;
+}
+
+/* === Page Fade-in Animation === */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* === Card Hover Effect === */
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* === Button Hover Effect === */
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* === Navigation Bar === */
+.navbar {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+  text-decoration: underline;
+}
+
+/* === Gallery Page Grid === */
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* === Art Image Styling === */
+.art-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* === Section Headings === */
+.section-title {
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* === Similar Art Items === */
+.similar-art {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.similar-art img {
+  width: 150px;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.similar-art img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+/* === Footer (Optional) === */
+.footer {
+  background-color: #343a40;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+}
